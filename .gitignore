@@ -1,0 +1,15 @@
+# Maven
+target/
+test-output/
+
+# Eclipse
+.settings/
+.classpath
+.project
+.factorypath
+
+# Java
+*.class
+
+# Logs
+*.log
